@@ -4,8 +4,6 @@ I build AI applications and the software around them: data pipelines, APIs, inte
 
 Based in Sydney. UNSW Computer Science, AI specialisation; **WAM 79**. Coursework completed November 2026, graduating March 2027. Open to graduate AI and software engineering roles.
 
-[Portfolio](https://ammarhannun.github.io/) · [Résumé](https://ammarhannun.github.io/assets/Ammar_Hannun_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/ammarhannun/)
-
 ## Selected work
 
 | Project | Engineering focus | Links |
